@@ -7,7 +7,9 @@ A compiled list of resources and projects related to the LEAPPs
 ## The LEAPPs
 - 🔗 Website - https://www.leapps.org/
 - 🤖 ALEAPP (Android) - https://leapps.org/releases#section-aleapp
+- 🖥️ DLEAPP (Mac/Windows) - https://leapps.org/releases#section-dleapp
 - 🍎 iLEAPP (iOS) - https://leapps.org/releases#section-ileapp
+- 🖼️ GLEAPP (Images) - https://leapps.org/releases#section-gleapp
 - 📁 RLEAPP (Returns) - https://leapps.org/releases#section-rleapp
 - 🚗 VLEAPP (Vehicles) - https://leapps.org/releases#section-vleapp
 - 🌋 LAVA (LEAPP Artifact Viewer App) - https://leapps.org/releases#section-lava
@@ -21,6 +23,9 @@ A compiled list of resources and projects related to the LEAPPs
 ### Autopsy
 - ALEAPP support - https://www.autopsy.com/yara-android-aleapp-domains-and-more-in-4-18-0/
 - iLEAPP support - https://www.autopsy.com/autopsy-4-17-highlights-summary-ileapp-heic/
+
+### LEXIS
+- https://github.com/G33KF/LEXIS
 
 ### Paraben
 - E3 Forensic Platform Importing iLeap and aLeap Data https://www.youtube.com/watch?v=5VecmUsJNc8
