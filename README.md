@@ -6,6 +6,7 @@ A compiled list of resources and projects related to the LEAPPs
 
 ## The LEAPPs
 - 🔗 Website - https://www.leapps.org/
+- 🚀 LEAPP Launcher - https://leapps.org/releases#section-launcher
 - 🤖 ALEAPP (Android) - https://leapps.org/releases#section-aleapp
 - 🖥️ DLEAPP (Mac/Windows) - https://leapps.org/releases#section-dleapp
 - 🍎 iLEAPP (iOS) - https://leapps.org/releases#section-ileapp
